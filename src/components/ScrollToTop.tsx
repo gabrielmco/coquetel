@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { ArrowUp } from "@phosphor-icons/react";
 
 const SCROLL_THRESHOLD = 700;
 
@@ -33,9 +34,9 @@ const ScrollToTop = () => {
       <button
         aria-label="Scroll to top"
         onClick={handleClick}
-        className="w-11 h-11 rounded-full shadow-lg bg-purple-600 hover:!bg-purple-900 transition-colors p-2 cursor-pointer active:scale-75"
+        className="w-11 h-11 rounded-full shadow-lg bg-[#e7d393] text-black hover:bg-white transition-colors p-2 cursor-pointer active:scale-75 flex justify-center items-center"
       >
-        <img src="/images/up-arrow.webp" alt="up-arrow" aria-hidden="true" />
+        <ArrowUp size={24} weight="bold" aria-hidden="true" />
       </button>
     </div>
   );

@@ -2,6 +2,8 @@ import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { allCocktails } from "../constants/index";
+import { CaretLeft, CaretRight } from "@phosphor-icons/react";
+
 const Menu = () => {
   const contentRef = useRef(null);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -47,17 +49,19 @@ const Menu = () => {
 
   return (
     <section id="menu" aria-labelledby="menu-heading">
-      <img src="/images/slider-left-leaf.webp" alt="left-leaf" id="m-left-leaf" />
-      <img src="/images/slider-right-leaf.webp" alt="right-leaf" id="m-right-leaf" />
+      <img src="/images/slider-left-leaf.webp" alt="" id="m-left-leaf" aria-hidden="true" />
+      <img src="/images/slider-right-leaf.webp" alt="" id="m-right-leaf" aria-hidden="true" />
       <h2 id="menu-heading" className="sr-only">
-        Cocktail Menu
+        Menu de coquetéis
       </h2>
-      <nav className="cocktail-tabs" aria-label="Cocktail Navigation">
+      <nav className="cocktail-tabs" aria-label="Navegação de coquetéis">
         {allCocktails.map((cocktail, index) => {
           const isActive = index === currentIndex;
           return (
             <button
               key={cocktail.id}
+              type="button"
+              aria-pressed={isActive}
               className={`${isActive ? "text-white border-white" : "text-white/50 border-white/50"}`}
               onClick={() => goToSlide(index)}
             >
@@ -69,13 +73,23 @@ const Menu = () => {
 
       <div className="content">
         <div className="arrows">
-          <button className="text-left prevBtn" onClick={() => goToSlide(currentIndex - 1)}>
-            <span>{prevCocktail.name}</span>
-            <img src="/images/right-arrow.webp" alt="right-arrow" aria-hidden="true" />
+          <button
+            type="button"
+            className="prevBtn flex items-center gap-2 text-left"
+            onClick={() => goToSlide(currentIndex - 1)}
+            aria-label={`Ver ${prevCocktail.name}`}
+          >
+            <CaretLeft size={32} className="text-white/50 hover:text-white transition-colors" aria-hidden="true" />
+            <span className="hidden md:inline-block">{prevCocktail.name}</span>
           </button>
-          <button className="text-left nextBtn" onClick={() => goToSlide(currentIndex + 1)}>
-            <span>{nextCocktail.name}</span>
-            <img src="/images/left-arrow.webp" alt="left-arrow" aria-hidden="true" />
+          <button
+            type="button"
+            className="nextBtn flex items-center gap-2 text-right"
+            onClick={() => goToSlide(currentIndex + 1)}
+            aria-label={`Ver ${nextCocktail.name}`}
+          >
+            <CaretRight size={32} className="text-white/50 hover:text-white transition-colors" aria-hidden="true" />
+            <span className="hidden md:inline-block">{nextCocktail.name}</span>
           </button>
         </div>
         <div className="cocktail">
@@ -83,7 +97,7 @@ const Menu = () => {
         </div>
         <div className="recipe">
           <div ref={contentRef} className="info">
-            <p>Recipe for:</p>
+            <p>Receita de:</p>
             <p id="title">{currentCocktail.name}</p>
           </div>
           <div className="details">

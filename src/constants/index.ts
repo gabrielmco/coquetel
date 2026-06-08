@@ -1,11 +1,11 @@
 const navLinks = [
   {
     id: "cocktails",
-    title: "Cocktails",
+    title: "Coquetéis",
   },
   {
     id: "about",
-    title: "About Us",
+    title: "Sobre Nós",
   },
   {
     id: "menu",
@@ -13,7 +13,7 @@ const navLinks = [
   },
   {
     id: "contact",
-    title: "Contact",
+    title: "Contato",
   },
 ];
 
@@ -21,13 +21,13 @@ const cocktailLists = [
   {
     name: "Chapel Hill Shiraz",
     country: "AU",
-    detail: "Battle",
+    detail: "Garrafa",
     price: "$10",
   },
   {
-    name: "Caten Malbee",
+    name: "Caten Malbec",
     country: "AU",
-    detail: "Battle",
+    detail: "Garrafa",
     price: "$49",
   },
   {
@@ -47,14 +47,14 @@ const cocktailLists = [
 const mockTailLists = [
   {
     name: "Tropical Bloom",
-    country: "US",
-    detail: "Battle",
+    country: "BR",
+    detail: "Garrafa",
     price: "$10",
   },
   {
     name: "Passionfruit Mint",
-    country: "US",
-    detail: "Battle",
+    country: "BR",
+    detail: "Garrafa",
     price: "$49",
   },
   {
@@ -65,98 +65,90 @@ const mockTailLists = [
   },
   {
     name: "Lavender Fizz",
-    country: "IE",
+    country: "FR",
     detail: "600 ml",
     price: "$29",
   },
 ];
 
-const profileLists = [
-  {
-    imgPath: "/images/profile1.webp",
-  },
-  {
-    imgPath: "/images/profile2.webp",
-  },
-  {
-    imgPath: "/images/profile3.webp",
-  },
-  {
-    imgPath: "/images/profile4.webp",
-  },
+const featureLists = [
+  "Misturas perfeitamente equilibradas",
+  "Decorado à perfeição",
+  "Sempre gelado",
+  "Batido e mexido com maestria",
 ];
 
-const featureLists = ["Perfectly balanced blends", "Garnished to perfection", "Ice-cold every time", "Expertly shaken & stirred"];
-
-const goodLists = ["Handpicked ingredients", "Signature techniques", "Bartending artistry in action", "Freshly muddled flavors"];
-
-const storeInfo = {
-  heading: "Where to Find Us",
-  address: "456, Raq Blvd. #404, Los Angeles, CA 90210",
-  contact: {
-    phone: "(555) 987-6543",
-    email: "hello@jsmcocktail.com",
-  },
-};
+const goodLists = [
+  "Ingredientes selecionados a dedo",
+  "Técnicas exclusivas",
+  "A arte de preparar coquetéis em ação",
+  "Sabores recém-esmagados",
+];
 
 const openingHours = [
-  { day: "Mon–Thu", time: "11:00am – 12am" },
-  { day: "Fri", time: "11:00am – 2am" },
-  { day: "Sat", time: "9:00am – 2am" },
-  { day: "Sun", time: "9:00am – 1am" },
+  { day: "Seg-qui", time: "11h - 00h" },
+  { day: "Sexta", time: "11h - 02h" },
+  { day: "Sábado", time: "09h - 02h" },
+  { day: "Domingo", time: "09h - 01h" },
 ];
 
 const socials = [
   {
     name: "Instagram",
-    icon: "/images/insta.webp",
-    url: "#",
+    url: "https://www.instagram.com/",
   },
   {
     name: "X (Twitter)",
-    icon: "/images/x.webp",
-    url: "#",
+    url: "https://x.com/",
   },
   {
     name: "Facebook",
-    icon: "/images/fb.webp",
-    url: "#",
+    url: "https://www.facebook.com/",
   },
 ];
 
 const allCocktails = [
   {
     id: 1,
-    name: "Classic Mojito",
-    image: "/images/drink1.webp",
-    title: "Simple Ingredients, Bold Flavor",
+    name: "Mojito Clássico",
+    image: "/images/drink1.png",
+    title: "A essência do frescor em cada gole",
     description:
-      "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
+      "O Mojito Clássico combina rum branco, hortelã fresca amassada, suco de limão espremido na hora, açúcar e água com gás. Leve, refrescante e icônico, ele equilibra doçura e acidez com precisão.",
   },
   {
     id: 2,
-    name: "Raspberry Mojito",
-    image: "/images/drink2.webp",
-    title: "A Zesty Classic That Never Fails",
+    name: "Mojito de Framboesa",
+    image: "/images/drink2.png",
+    title: "Intensidade frutada com toque refrescante",
     description:
-      "The Margarita is a classic that balances tangy lime, smooth tequila, and a touch of sweetness. Shaken, frozen, or on the rocks—it’s always crisp & refreshing.",
+      "Uma versão vibrante do clássico: framboesas frescas amassadas se unem ao rum branco, hortelã e limão para criar uma bebida rubi, aromática e levemente ácida.",
   },
   {
     id: 3,
-    name: "Violet Breeze",
-    image: "/images/drink3.webp",
-    title: "Simple Ingredients, Bold Flavor",
+    name: "Brisa Violeta",
+    image: "/images/drink3.png",
+    title: "Elegância floral em um copo",
     description:
-      "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
+      "Inspirada nas infusões botânicas, a Brisa Violeta combina gin floral, elderflower e limão siciliano. A cor muda com o pH, criando um momento visual e sensorial à mesa.",
   },
   {
     id: 4,
-    name: "Curacao Mojito",
-    image: "/images/drink4.webp",
-    title: "Crafted With Care, Poured With Love",
+    name: "Mojito de Curaçao",
+    image: "/images/drink4.png",
+    title: "Azul tropical, sabor que surpreende",
     description:
-      "Each cocktail is made with fresh ingredients and a passion for perfecting every pour, whether you're celebrating or simply relaxing.",
+      "O Mojito de Curaçao traz a ousadia do licor azul caribenho ao frescor do rum e da hortelã. A cor vibrante e o toque cítrico fazem dele uma criação marcante.",
   },
 ];
 
-export { navLinks, cocktailLists, mockTailLists, profileLists, featureLists, goodLists, openingHours, storeInfo, socials, allCocktails };
+export {
+  navLinks,
+  cocktailLists,
+  mockTailLists,
+  featureLists,
+  goodLists,
+  openingHours,
+  socials,
+  allCocktails,
+};

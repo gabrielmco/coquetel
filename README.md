@@ -1,46 +1,33 @@
-# 🍹 GSAP Cocktail Website
+# Velvet Lounge
 
-A **stunning, scroll-driven cocktail website** built with **React, Tailwind CSS, and GSAP**.  
-This project delivers a cinematic, interactive web experience with advanced **scroll-triggered animations**, **SplitText reveals**, **parallax effects**, and a fully responsive UI.  
+Site de coquetelaria premium feito com React, Tailwind CSS v4, GSAP e Lenis. A experiência combina tipografia editorial, vídeo sincronizado ao scroll, máscaras animadas, navegação responsiva e microinterações.
 
----
+## Stack
 
-## 🚀 Features
+- React 19
+- Vite 7
+- Tailwind CSS 4 com `@tailwindcss/vite`
+- GSAP com `ScrollTrigger` e `SplitText`
+- Lenis para smooth scroll
+- Phosphor Icons
 
-### 🎬 Animations & Interactions
-- **SplitText Animations** → Impactful text reveals for headings and intros  
-- **ScrollTrigger Effects** → Scroll-driven animations with timeline control  
-- **Parallax Scrolling** → Immersive depth that reacts to user scroll  
-- **Pinned Sections** → Lock sections while animating content for smooth storytelling  
-- **Scroll-Synced Video Playback** → Control video progress with scroll for cinematic experiences  
-- **Image Masking Effects** → Scroll-based masks and transitions for bold visuals  
-- **Custom Carousel** → Fully animated carousel with navigation & transitions  
-- **Seamless Timeline Animations** → GSAP-powered animations across multiple sections  
+## Rodar localmente
 
-### 🖥️ UI & Responsiveness
-- Modern **React + Tailwind CSS** stack  
-- Fully **responsive design** for all screen sizes  
-- Smooth transitions and motion design for a polished user experience  
+```bash
+npm install
+npm run dev
+```
 
----
+## Validar
 
-## 🛠️ Tech Stack
+```bash
+npm run lint
+npm run build
+```
 
-- **React** – Component-based UI  
-- **Tailwind CSS** – Utility-first styling  
-- **GSAP (GreenSock Animation Platform)**  
-  - `ScrollTrigger`  
-  - `SplitText`  
-  - Timeline animations  
+## Notas de qualidade
 
----
-
-## 📸 Screenshots
-
-   <img src="public/preview.png" >
-
----
-
-## 🚀 Live Demo
-
-[🔗 View Live Demo](https://mojitococktails1.netlify.app)
+- Lenis é desativado automaticamente quando o usuário prefere movimento reduzido.
+- O site inclui skip link, foco visível, metadados SEO/Open Graph e Schema.org.
+- Imagens decorativas usam `alt=""` e `aria-hidden="true"`.
+- Textos em português foram normalizados para UTF-8.

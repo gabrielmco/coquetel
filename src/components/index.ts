@@ -6,3 +6,6 @@ export { default as Art } from "../sections/Art";
 export { default as Menu } from "../sections/Menu";
 export { default as Contact } from "../sections/Contact";
 export { default as ScrollToTop } from "./ScrollToTop";
+export { default as CustomCursor } from "./CustomCursor";
+export { default as LoadingScreen } from "./LoadingScreen";
+export { default as ScrollProgress } from "./ScrollProgress";

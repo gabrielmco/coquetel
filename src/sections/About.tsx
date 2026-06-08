@@ -1,6 +1,7 @@
 import gsap from "gsap";
 import { SplitText } from "gsap/all";
 import { useGSAP } from "@gsap/react";
+
 const About = () => {
   useGSAP(() => {
     const titleSplit = SplitText.create("#about h2", {
@@ -31,54 +32,49 @@ const About = () => {
       "-=0.5"
     );
   });
+
   return (
     <div id="about">
       <div className="mb-16 md:px-0 px-5">
         <div className="content">
           <div className="md:col-span-8">
-            <p className="badge">Best Cocktails</p>
+            <p className="badge">Coquetelaria de Elite</p>
             <h2>
-              Where every detail matters <span className="text-white">-</span>
-              from muddle to garnish
+              Onde cada detalhe importa <span className="text-white">-</span>
+              do preparo à guarnição
             </h2>
           </div>
           <div className="sub-content">
             <p>
-              Every cocktail we serve is a reflection of our obsession with detail — from the first muddle to the final garnish. That care is what
-              turns a simple drink into something truly memorable.
+              Cada coquetel que servimos é um reflexo da nossa obsessão pelos detalhes, do primeiro amassar de ingredientes até a guarnição final. Esse cuidado transforma um simples drink em algo memorável.
             </p>
             <div>
               <p className="md:text-3xl text-xl font-bold">
                 <span>4.5</span>/5
               </p>
-              <p className="text-sm text-white-100">More than +12000 customers</p>
+              <p className="text-sm text-white-100">Mais de 12.000 clientes satisfeitos</p>
             </div>
           </div>
         </div>
       </div>
 
       <div className="top-grid">
-        <div className="md:col-span-3">
-          <div className="noisy" />
-          <img src="/images/abt1.webp" alt="grid-img-1" />
+        <div className="md:col-span-3 group">
+          <img src="/images/abt1.png" alt="Bartender finalizando um coquetel com guarnição" loading="lazy" decoding="async" />
         </div>
-        <div className="md:col-span-6">
-          <div className="noisy" />
-          <img src="/images/abt2.webp" alt="grid-img-2" />
+        <div className="md:col-span-6 group">
+          <img src="/images/abt2.png" alt="Bartender preparando um coquetel na coqueteleira" loading="lazy" decoding="async" />
         </div>
-        <div className="md:col-span-3">
-          <div className="noisy" />
-          <img src="/images/abt5.webp" alt="grid-img-5" />
+        <div className="md:col-span-3 group">
+          <img src="/images/abt5.png" alt="Taça elegante de coquetel em close" loading="lazy" decoding="async" />
         </div>
       </div>
       <div className="bottom-grid">
         <div className="md:col-span-8">
-          <div className="noisy" />
-          <img src="/images/abt3.webp" alt="grid-img-3" />
+          <img src="/images/abt3.png" alt="Três coquetéis artesanais sobre o balcão" loading="lazy" decoding="async" />
         </div>
         <div className="md:col-span-4">
-          <div className="noisy" />
-          <img src="/images/abt4.webp" alt="grid-img-4" />
+          <img src="/images/abt4.png" alt="Ingredientes frescos para coquetéis vistos de cima" loading="lazy" decoding="async" />
         </div>
       </div>
     </div>

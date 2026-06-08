@@ -21,14 +21,15 @@ const Cocktails = () => {
       y: 100,
     });
   });
+
   return (
-    <section id="cocktails" className="noisy">
-      <img src="/images/cocktail-left-leaf.webp" alt="l-leaf" id="c-left-leaf" />
-      <img src="/images/cocktail-right-leaf.webp" alt="r-leaf" id="c-right-leaf" />
+    <section id="cocktails">
+      <img src="/images/cocktail-left-leaf.webp" alt="" id="c-left-leaf" aria-hidden="true" />
+      <img src="/images/cocktail-right-leaf.webp" alt="" id="c-right-leaf" aria-hidden="true" />
 
       <div className="list">
         <div className="popular">
-          <h2>Most popular cocktails:</h2>
+          <h2>Coquetéis mais populares:</h2>
           <ul>
             {cocktailLists.map(({ name, country, detail, price }) => (
               <li key={name}>
@@ -45,7 +46,7 @@ const Cocktails = () => {
         </div>
 
         <div className="loved">
-          <h2>Most loved mocktails:</h2>
+          <h2>Mocktails mais amados:</h2>
           <ul>
             {mockTailLists.map(({ name, country, detail, price }) => (
               <li key={name}>
