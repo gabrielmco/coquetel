@@ -1,5 +1,8 @@
 # Velvet Lounge
 
+![Hero Screenshot](hero-screenshot.png)
+
+
 Site de coquetelaria premium feito com React, Tailwind CSS v4, GSAP e Lenis. A experiência combina tipografia editorial, vídeo sincronizado ao scroll, máscaras animadas, navegação responsiva e microinterações.
 
 ## Stack
